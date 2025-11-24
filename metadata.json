@@ -1,0 +1,5 @@
+{
+  "name": "EstateMind CMA",
+  "description": "An AI-powered Comparative Market Analysis tool that generates detailed property reports using OpenRouter API.",
+  "requestFramePermissions": []
+}
